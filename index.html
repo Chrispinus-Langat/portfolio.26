@@ -2,20 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>try{var t=localStorage.getItem("th");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chrispinus Langat — Full-stack developer</title>
 <meta name="description" content="Chrispinus Langat builds fast, reliable web and mobile products for growing teams. Portfolio, case studies and a hidden terminal.">
-<meta property="og:title" content="Chrispinus Langat    — Full-stack developer">
+<meta name="theme-color" content="#0a0f0d" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#f3f7f5" media="(prefers-color-scheme:light)">
+<!-- EDIT: replace YOURDOMAIN.com and add a 1200x630 og.png -->
+<link rel="canonical" href="https://YOURDOMAIN.com/">
+<meta property="og:title" content="Chrispinus Langat — Full-stack developer">
 <meta property="og:description" content="Case studies, skills and a terminal you can type into.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://YOURDOMAIN.com/">
+<meta property="og:image" content="https://YOURDOMAIN.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://YOURDOMAIN.com/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⌨️%3C/text%3E%3C/svg%3E">
+<noscript><style>.rv{opacity:1;transform:none}#boot{display:none}</style></noscript>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <script type="application/ld+json" id="ld"></script>
 <style>
-:root{--bg:#0a0f0d;--fg:#eef3f0;--mut:#9aaaa3;--line:#22302a;--ac:#3ddba8;--acfg:#04140e;--panel:#0f1714;--hd:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--bd:"Instrument Sans",system-ui,-apple-system,sans-serif;--mo:"JetBrains Mono",ui-monospace,Consolas,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
-@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f7f5;--fg:#0b1511;--mut:#4b5b54;--line:#cfdad4;--ac:#087a58;--acfg:#fff;--panel:#fff;color-scheme:light}}
-:root[data-theme=light]{--bg:#f3f7f5;--fg:#0b1511;--mut:#4b5b54;--line:#cfdad4;--ac:#087a58;--acfg:#fff;--panel:#fff;color-scheme:light}
-:root[data-theme=dark]{--bg:#0a0f0d;--fg:#eef3f0;--mut:#9aaaa3;--line:#22302a;--ac:#3ddba8;--acfg:#04140e;--panel:#0f1714;color-scheme:dark}
+:root{--bg:#0a0f0d;--fg:#eef3f0;--mut:#9aaaa3;--line:#22302a;--ac:#3ddba8;--acfg:#04140e;--panel:#0f1714;--tbg:#050a08;--tfg:#cdeee2;--tln:#1f3a30;--tac:#3ddba8;--tmu:#7fa898;--hd:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--bd:"Instrument Sans",system-ui,-apple-system,sans-serif;--mo:"JetBrains Mono",ui-monospace,Consolas,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f7f5;--fg:#0b1511;--mut:#4b5b54;--line:#cfdad4;--ac:#087a58;--acfg:#fff;--panel:#fff;--tbg:#eef5f1;--tfg:#1a3a2e;--tln:#a8c7b6;--tac:#087a58;--tmu:#346b56;color-scheme:light}}
+:root[data-theme=light]{--bg:#f3f7f5;--fg:#0b1511;--mut:#4b5b54;--line:#cfdad4;--ac:#087a58;--acfg:#fff;--panel:#fff;--tbg:#eef5f1;--tfg:#1a3a2e;--tln:#a8c7b6;--tac:#087a58;--tmu:#346b56;color-scheme:light}
+:root[data-theme=dark]{--bg:#0a0f0d;--fg:#eef3f0;--mut:#9aaaa3;--line:#22302a;--ac:#3ddba8;--acfg:#04140e;--panel:#0f1714;--tbg:#050a08;--tfg:#cdeee2;--tln:#1f3a30;--tac:#3ddba8;--tmu:#7fa898;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.65 var(--bd);-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.02;margin:0}
@@ -25,6 +36,7 @@ a{color:var(--ac);text-underline-offset:3px}button{font:inherit;color:inherit;cu
 .skip{position:absolute;left:-999px;top:8px;background:var(--ac);color:var(--acfg);padding:8px 12px;z-index:99}.skip:focus{left:8px}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}section{padding:clamp(64px,10vw,128px) 0;border-top:1px solid var(--line)}
 .mono{font-family:var(--mo);font-size:.85rem;color:var(--mut)}
+@media(pointer:coarse){.kbd{display:none}}
 #bar{position:fixed;top:0;left:0;height:2px;width:0;background:var(--ac);z-index:60}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:56px}nav .logo{font:700 1.1rem var(--hd);color:var(--fg);text-decoration:none;margin-right:auto}
@@ -38,14 +50,14 @@ h1{font-size:clamp(3.2rem,12vw,9rem);font-weight:800;letter-spacing:-.05em;line-
 @keyframes bl{50%{opacity:0}}
 .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;font:500 .8rem var(--mo);margin-bottom:24px}.badge i{width:8px;height:8px;border-radius:50%;background:var(--ac);animation:pl 1.8s infinite}
 @keyframes pl{0%{box-shadow:0 0 0 0 var(--ac)}100%{box-shadow:0 0 0 10px transparent}}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}.btn{display:inline-block;padding:12px 22px;border:1px solid var(--ac);border-radius:4px;text-decoration:none;font-weight:600;color:var(--ac);background:none;transition:transform .15s}.btn.p{background:var(--ac);color:var(--acfg)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}.btn{display:inline-block;padding:12px 22px;border:1px solid var(--ac);border-radius:4px;text-decoration:none;font-weight:600;color:var(--ac);background:none;transition:transform .15s}.btn.p{background:var(--ac);color:var(--acfg)}.btn:disabled{opacity:.6}
 .hero-in>*{animation:up .8s both}.hero-in>*:nth-child(2){animation-delay:.1s}.hero-in>*:nth-child(3){animation-delay:.2s}.hero-in>*:nth-child(n+4){animation-delay:.3s}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
 .about{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,6vw,80px);margin-top:40px}@media(max-width:760px){.about{grid-template-columns:1fr}}
-.facts{display:grid;gap:0;margin:24px 0 0;padding:0;list-style:none}.facts li{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0}
-.av{width:100%;max-width:280px;border:1px solid var(--line)}
+.facts{display:grid;margin:24px 0 0;padding:0;list-style:none}.facts li{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0}
+.av{width:100%;max-width:280px;border:1px solid var(--line);border-radius:8px;aspect-ratio:1/1}
 .work{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:32px}
-.card{grid-column:span 6;border:1px solid var(--line);padding:24px;background:var(--panel);transition:opacity .3s,transform .3s}.card:nth-child(3n+1){grid-column:span 7}.card:nth-child(3n+2){grid-column:span 5}
+.card{grid-column:span 6;border:1px solid var(--line);padding:24px;background:var(--panel);transition:opacity .3s,transform .3s,border-color .2s}.card:hover{border-color:var(--ac)}.card:nth-child(3n+1){grid-column:span 7}.card:nth-child(3n+2){grid-column:span 5}
 .card.hide{display:none}.card.fade{opacity:0;transform:scale(.97)}@media(max-width:760px){.card,.card:nth-child(n){grid-column:1/-1}}
 .card h3{font-size:1.6rem;margin-bottom:8px}.card dl{margin:12px 0}.card dt{font:500 .8rem var(--mo);color:var(--ac)}.card dd{margin:0 0 8px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}.tags li,.chip{border:1px solid var(--line);padding:2px 10px;font:500 .8rem var(--mo);border-radius:3px;color:var(--mut)}
@@ -53,70 +65,69 @@ h1{font-size:clamp(3.2rem,12vw,9rem);font-weight:800;letter-spacing:-.05em;line-
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.more{display:none;border-top:1px dashed var(--line);margin-top:12px;padding-top:12px}.card.open .more{display:block}
 .matrix{display:grid;grid-template-columns:200px 1fr;margin-top:32px}.matrix>*{border-top:1px solid var(--line);padding:16px 0}.matrix h3{font-size:1.2rem}@media(max-width:600px){.matrix{grid-template-columns:1fr}.matrix h3{border:0;padding-bottom:0}}
 .tl{margin:32px 0 0;padding:0 0 0 28px;list-style:none;border-left:1px solid var(--line)}.tl li{position:relative;padding-bottom:32px}.tl li:before{content:"";position:absolute;left:-33px;top:9px;width:9px;height:9px;background:var(--ac);border-radius:50%}.tl h3{font-size:1.3rem}.tl ul{margin:8px 0 0;padding-left:18px;color:var(--mut)}
-#heat{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:3px;margin-top:28px;overflow-x:auto;padding-bottom:6px}#heat i{width:12px;height:12px;border-radius:2px;background:var(--line)}
-#heat i[data-l="1"]{background:color-mix(in srgb,var(--ac) 25%,var(--line))}#heat i[data-l="2"]{background:color-mix(in srgb,var(--ac) 50%,var(--line))}#heat i[data-l="3"]{background:color-mix(in srgb,var(--ac) 75%,var(--line))}#heat i[data-l="4"]{background:var(--ac)}
 blockquote{margin:0;padding:8px 0 8px 20px;border-left:2px solid var(--ac)}blockquote footer{color:var(--mut);font-size:.9rem}.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;margin-top:32px}
 form{display:grid;gap:14px;max-width:560px;margin-top:28px}label{display:grid;gap:4px;font-weight:500}input,textarea{font:inherit;background:var(--panel);color:var(--fg);border:1px solid var(--line);padding:10px 12px;border-radius:4px}input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#e5484d}.err{color:#e5484d;font-size:.85rem;min-height:1em}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}footer.f{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:.9rem}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
 #term,#pal{position:fixed;inset:0;z-index:80;display:none;background:rgba(0,0,0,.6);padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}#term.open,#pal.open{display:flex;align-items:center;justify-content:center}
-.tw{width:min(900px,100%);height:min(560px,100%);background:#050a08;color:#cdeee2;border:1px solid #1f3a30;border-radius:8px;display:flex;flex-direction:column;font:400 .9rem/1.5 var(--mo);position:relative;overflow:hidden}
-.crt .tw:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);box-shadow:inset 0 0 60px rgba(61,219,168,.08)}
-.th{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid #1f3a30;color:#7fa898}.th button{background:none;border:0;color:#7fa898;font:inherit}
-#out{flex:1;overflow:auto;padding:12px;white-space:pre-wrap;word-break:break-word}#out a{color:#3ddba8}#out .c{color:#3ddba8}
-.pr{display:flex;gap:8px;padding:10px 12px;border-top:1px solid #1f3a30}.pr span{color:#3ddba8;white-space:nowrap}#in{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;outline:0;caret-color:#3ddba8}
-#mx{position:absolute;inset:36px 0 0 0;display:none;background:#050a08}
+.tw{width:min(900px,100%);height:min(560px,100%);background:var(--tbg);color:var(--tfg);border:1px solid var(--tln);border-radius:8px;display:flex;flex-direction:column;font:400 .9rem/1.5 var(--mo);position:relative;overflow:hidden}
+.crt .tw:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px);box-shadow:inset 0 0 50px color-mix(in srgb,var(--tac) 10%,transparent)}
+.th{display:flex;justify-content:space-between;padding:8px 12px;border-bottom:1px solid var(--tln);color:var(--tmu)}.th button{background:none;border:0;color:var(--tmu);font:inherit}
+#out{flex:1;overflow:auto;padding:12px;white-space:pre-wrap;word-break:break-word}#out a,#out .c{color:var(--tac)}
+.pr{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--tln)}.pr span{color:var(--tac);white-space:nowrap}#in{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;outline:0;caret-color:var(--tac)}
 .pb{width:min(520px,100%);background:var(--panel);border:1px solid var(--line);border-radius:8px;align-self:flex-start;margin-top:12vh}.pb input{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0}.pb ul{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}.pb li button{width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:4px}.pb li button:hover,.pb li button.sel{background:var(--line)}
-#cur{position:fixed;width:28px;height:28px;border:1px solid var(--ac);border-radius:50%;pointer-events:none;z-index:90;transform:translate(-50%,-50%);transition:width .2s,height .2s;display:none}
-#boot{position:fixed;inset:0;z-index:100;background:#050a08;color:#7fe8c3;font:400 .85rem/1.6 var(--mo);padding:24px;white-space:pre-wrap;transition:opacity .5s}
+#cur{position:fixed;width:28px;height:28px;border:1px solid var(--ac);border-radius:50%;pointer-events:none;z-index:90;transform:translate(-50%,-50%);display:none}
+#boot{position:fixed;inset:0;z-index:100;background:var(--tbg);color:var(--tac);font:400 .85rem/1.6 var(--mo);padding:24px;white-space:pre-wrap;transition:opacity .5s}
 #toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ac);color:var(--acfg);padding:8px 16px;border-radius:4px;z-index:95;display:none;font-weight:600}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div id="bar"></div><div id="cur" aria-hidden="true"></div><div id="boot" aria-hidden="true"></div><div id="toast" role="status"></div>
-<nav aria-label="Primary"><div class="wrap"><a class="logo" href="#top" id="logo"></a>
+<nav aria-label="Primary"><div class="wrap"><a class="logo" href="#top" id="logo">Chrispinus Langat</a>
 <div class="links" id="links"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
 <button class="ib" id="tbtn" aria-label="Open terminal">&gt;_</button><button class="ib" id="thm" aria-label="Toggle theme">Theme</button><button class="ib" id="burger" aria-label="Menu" aria-expanded="false">Menu</button></div></nav>
 <main id="main">
 <section id="hero"><canvas id="cv" aria-hidden="true"></canvas><div class="wrap hero-in" id="top">
-<div class="badge"><i></i>Open to work</div><h1 id="hn"></h1><p class="role" id="hr"></p><div class="typed" id="ty" aria-live="off"></div>
-<p id="hp" style="margin-top:12px"></p><div class="cta"><a class="btn p mag" href="#work">View work</a><a class="btn mag" href="#contact">Contact</a></div>
-<div class="mono">Press ` to open the terminal · / for the command palette</div></div></section>
-<section id="about"><div class="wrap rv"><h2 id="gr"></h2><div class="about"><div><svg class="av" viewBox="0 0 200 200" role="img" aria-label="Avatar placeholder"><rect width="200" height="200" fill="var(--panel)"/><circle cx="100" cy="78" r="36" fill="none" stroke="var(--ac)" stroke-width="2"/><path d="M30 190c8-46 40-62 70-62s62 16 70 62" fill="none" stroke="var(--ac)" stroke-width="2"/></svg>
-<ul class="facts" id="facts"></ul></div><div><p id="bio"></p><h3 style="font-size:1.3rem;margin:28px 0 10px">Currently learning and building</h3><ul id="now"></ul></div></div></div></section>
-<section id="work"><div class="wrap rv"><h2>Selected work</h2><div class="filters" id="flt" role="group" aria-label="Filter by stack"></div><div class="work" id="wk"></div></div></section>
+<div class="badge"><i></i>Open to work</div><h1 id="hn">Chrispinus Langat</h1><p class="role" id="hr">Full-stack developer in Nairobi, Kenya</p><div class="typed" id="ty" aria-live="off"></div>
+<p id="hp" style="margin-top:12px">I build fast, reliable web and mobile products for startups and small teams.</p><div class="cta"><a class="btn p mag" href="#work">View work</a><a class="btn mag" href="#contact">Contact</a></div>
+<div class="mono kbd">Press ` to open the terminal · / for the command palette</div></div></section>
+<section id="about"><div class="wrap rv"><h2 id="gr">Here’s the short version.</h2><div class="about"><div>
+<svg class="av" viewBox="0 0 200 200" role="img" aria-label="Chrispinus Langat avatar placeholder"><rect width="200" height="200" fill="var(--panel)"/><circle cx="100" cy="100" r="78" fill="none" stroke="var(--ac)" stroke-width="2"/><text x="100" y="120" text-anchor="middle" font-family="Bricolage Grotesque,system-ui,sans-serif" font-size="64" font-weight="800" fill="var(--ac)">CL</text></svg>
+<ul class="facts" id="facts"></ul></div><div><p id="bio">Full-stack developer shipping payments, logistics and health products.</p><h3 style="font-size:1.3rem;margin:28px 0 10px">Currently learning and building</h3><ul id="now"></ul></div></div></div></section>
+<section id="work"><div class="wrap rv"><h2>Selected work</h2><div class="filters" id="flt" role="group" aria-label="Filter by stack"></div><div class="work" id="wk"></div>
+<noscript><ul><li><b>PayFlow</b>: reconciliation time down 92% for 1,200 merchants.</li><li><b>FieldKit</b>: offline sync at 99.8% success for 3,000 daily users.</li><li><b>Routely</b>: delivery cost per drop cut by 18%.</li><li><b>Quill</b>: 1,500 signups in the first month.</li></ul></noscript></div></section>
 <section id="skills"><div class="wrap rv"><h2>Skills</h2><div class="matrix" id="sk"></div></div></section>
 <section id="experience"><div class="wrap rv"><h2>Experience</h2><ol class="tl" id="ex"></ol></div></section>
-<section id="activity"><div class="wrap rv"><h2>Activity</h2><p class="mono" style="margin-top:12px">Sample data, generated in your browser. Not my real GitHub history.</p><div id="heat" role="img" aria-label="Sample contribution heatmap"></div></div></section>
 <section id="words"><div class="wrap rv"><h2>What people say</h2><div class="quotes" id="qt"></div></div></section>
 <section id="contact"><div class="wrap rv"><h2>Let’s build something</h2>
-<form id="cf" novalidate><label>Name<input name="n" autocomplete="name" required><span class="err"></span></label><label>Email<input name="e" type="email" autocomplete="email" required><span class="err"></span></label><label>Message<textarea name="m" rows="5" required></textarea><span class="err"></span></label><button class="btn p" type="submit">Send message</button><p id="ok" role="status" hidden>Thanks — your email app should open with the message ready to send.</p></form>
-<div class="row" id="soc"><button class="btn" id="cp">Copy email</button><a class="btn" id="rs" href="#">Download résumé</a></div></div></section>
+<form id="cf" novalidate><label>Name<input name="n" autocomplete="name" required><span class="err"></span></label><label>Email<input name="e" type="email" autocomplete="email" required><span class="err"></span></label><label>Message<textarea name="m" rows="5" required></textarea><span class="err"></span></label><button class="btn p" type="submit">Send message</button><p id="ok" role="status" hidden></p></form>
+<div class="row" id="soc"><button class="btn" id="cp">Copy email</button><a class="btn" id="rs" href="#">Download CV</a></div></div></section>
 </main>
 <footer class="f"><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><span>Built with HTML, CSS &amp; JS</span><a href="#top">Back to top</a></div></footer>
-<div id="term" role="dialog" aria-modal="true" aria-label="Terminal"><div class="tw"><div class="th"><span>visitor@portfolio</span><span><button id="crt" aria-pressed="true">CRT on</button> <button id="tx">Close (Esc)</button></span></div><div id="out" tabindex="-1" aria-live="polite"></div><canvas id="mx"></canvas><div class="pr"><span>visitor@portfolio:~$</span><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></div></div></div>
+<div id="term" role="dialog" aria-modal="true" aria-label="Terminal"><div class="tw"><div class="th"><span>visitor@portfolio</span><span><button id="crt" aria-pressed="true">CRT on</button> <button id="tx">Close (Esc)</button></span></div><div id="out" tabindex="-1" aria-live="polite"></div><div class="pr"><span>visitor@portfolio:~$</span><input id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></div></div></div>
 <div id="pal" role="dialog" aria-modal="true" aria-label="Command palette"><div class="pb"><input id="pq" placeholder="Jump to…" aria-label="Search commands"><ul id="pl"></ul></div></div>
 <script>
 /* ============ EDIT YOUR INFO HERE (page + terminal both read this) ============ */
+const WF_KEY=""; /* EDIT: free key from web3forms.com. Empty = falls back to mailto */
 const D={
-name:"Chrispinus Langat",title:"Full-stack developer",location:"Nairobi, Kenya",tz:"Africa/Nairobi",since:2018,
+name:"Chrispinus Langat",title:"Full-stack developer",location:"Nairobi, Kenya",tz:"Africa/Nairobi",since:2020,
 pitch:"I build fast, reliable web and mobile products for startups and small teams.",
-bio:"I’m a full-stack developer who likes turning messy workflows into calm, quick interfaces. I’ve shipped payments, logistics and health products used by thousands. I care about performance, accessibility and clear writing. [Placeholder bio — replace me.]",
+bio:"I’m a full-stack developer who likes turning messy workflows into calm, quick interfaces. I’ve shipped payments, logistics and health products used by thousands. I care about performance, accessibility and clear writing.", /* EDIT: make it yours */
 typed:["Shipping Flutter apps","Designing APIs that last","Making slow pages fast"],
 now:["Learning Rust for systems tooling","Building an offline-first Flutter notes app","Reading about distributed databases"],
-email:"hello@example.com",github:"https://github.com/yourname",linkedin:"https://linkedin.com/in/yourname",x:"https://x.com/yourname",resume:"#",
-projects:[
-{id:"payflow",name:"PayFlow",problem:"Merchants waited days to reconcile mobile-money payments.",role:"Lead engineer",stack:["Node","Postgres","React"],result:"Reconciliation time down 92% across 1,200 merchants.",live:"#",repo:"#"},
-{id:"fieldkit",name:"FieldKit",problem:"Health workers lost data in low-connectivity areas.",role:"Mobile developer",stack:["Flutter","SQLite","Firebase"],result:"Offline sync with 99.8% success; 3,000 daily users.",live:"#",repo:"#"},
-{id:"routely",name:"Routely",problem:"Dispatchers planned delivery routes by hand.",role:"Full-stack developer",stack:["React","Node","Redis"],result:"Delivery cost per drop cut by 18%.",live:"#",repo:"#"},
-{id:"quill",name:"Quill",problem:"Small teams needed a lightweight docs tool.",role:"Solo builder",stack:["Svelte","Postgres"],result:"1,500 signups in the first month, no ad spend.",live:"#",repo:"#"}],
+email:"hello@example.com",github:"https://github.com/yourname",linkedin:"https://linkedin.com/in/yourname",x:"",resume:"", /* EDIT: resume e.g. "/Chrispinus-Langat-CV.pdf"; empty hides the button */
+projects:[ /* EDIT: live/repo URLs; leave "" to hide a link */
+{id:"payflow",name:"PayFlow",problem:"Merchants waited days to reconcile mobile-money payments.",role:"Lead engineer",stack:["Node","Postgres","React"],result:"Reconciliation time down 92% across 1,200 merchants.",live:"",repo:""},
+{id:"fieldkit",name:"FieldKit",problem:"Health workers lost data in low-connectivity areas.",role:"Mobile developer",stack:["Flutter","SQLite","Firebase"],result:"Offline sync with 99.8% success; 3,000 daily users.",live:"",repo:""},
+{id:"routely",name:"Routely",problem:"Dispatchers planned delivery routes by hand.",role:"Full-stack developer",stack:["React","Node","Redis"],result:"Delivery cost per drop cut by 18%.",live:"",repo:""},
+{id:"quill",name:"Quill",problem:"Small teams needed a lightweight docs tool.",role:"Solo builder",stack:["Svelte","Postgres"],result:"1,500 signups in the first month, no ad spend.",live:"",repo:""}],
 skills:{Languages:["TypeScript","Dart","Python","SQL","Rust (learning)"],Frameworks:["React","Flutter","Node.js","Express","Svelte"],Tools:["Git","Docker","Postgres","Redis","Figma"],Practices:["Testing","Accessibility","CI/CD","Code review","Performance budgets"]},
 experience:[
 {role:"Senior developer",org:"Acme Pay",dates:"2022 – now",pts:["Led a 5-person team that rebuilt checkout; conversion rose 14%.","Cut API p95 latency from 900 ms to 180 ms."]},
 {role:"Mobile developer",org:"Healthbridge",dates:"2020 – 2022",pts:["Shipped a Flutter app now used in 40 clinics.","Introduced automated tests, halving release bugs."]},
 {role:"BSc Computer Science",org:"University of Nairobi",dates:"2014 – 2018",pts:["Graduated with first-class honours.","Taught the data structures lab."]}],
-quotes:[{t:"Chrispinus Langat turned a six-month backlog into a launch in eight weeks.",a:"Jane Doe, CTO, Acme Pay (placeholder)"},{t:"Calm under pressure and great at explaining trade-offs.",a:"Sam Otieno, PM, Healthbridge (placeholder)"}]};
+quotes:[] /* EDIT: [{t:"...",a:"Name, Role, Company"}] with permission. Empty hides the section */};
 /* ============ helpers ============ */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia("(prefers-reduced-motion:reduce)").matches,H=document.documentElement;
@@ -126,30 +137,28 @@ const yrs=new Date().getFullYear()-D.since;
 const go=id=>{closeAll();document.getElementById(id)?.scrollIntoView({behavior:RM?"auto":"smooth"})};
 /* ============ render ============ */
 $("#logo").textContent=D.name;$("#hn").textContent=D.name;$("#hr").textContent=D.title+" in "+D.location;$("#hp").textContent=D.pitch;$("#bio").textContent=D.bio;
-$("#ld").textContent=JSON.stringify({"@context":"https://schema.org","@type":"Person",name:D.name,jobTitle:D.title,email:D.email,sameAs:[D.github,D.linkedin,D.x]});
+$("#ld").textContent=JSON.stringify({"@context":"https://schema.org","@type":"Person",name:D.name,jobTitle:D.title,email:D.email,sameAs:[D.github,D.linkedin,D.x].filter(Boolean)});
 $("#now").innerHTML=D.now.map(x=>`<li>${esc(x)}</li>`).join("");
 $("#facts").innerHTML=`<li><span>Location</span><span>${esc(D.location)}</span></li><li><span>Local time</span><span id="clk" class="mono"></span></li><li><span>Experience</span><span>${yrs} years</span></li>`;
-const greet=()=>{const h=+new Intl.DateTimeFormat("en",{hour:"numeric",hour12:false,timeZone:D.tz}).format(new Date())%24;return h<12?"Good morning":h<18?"Good afternoon":"Good evening"};
+/* greeting uses the VISITOR's local time */
+const greet=()=>{const h=new Date().getHours();return h<5?"Hello":h<12?"Good morning":h<18?"Good afternoon":"Good evening"};
 $("#gr").textContent=greet()+". Here’s the short version.";
+/* clock shows YOUR time (D.tz) */
 setInterval(function t(){$("#clk").textContent=new Date().toLocaleTimeString("en-GB",{timeZone:D.tz});return t}(),1000);
 const stacks=[...new Set(D.projects.flatMap(p=>p.stack))];
 $("#flt").innerHTML=["All",...stacks].map((s,i)=>`<button class="chip" aria-pressed="${!i}" data-s="${s}">${s}</button>`).join("");
 $("#wk").innerHTML=D.projects.map(p=>`<article class="card" data-st="${p.stack.join("|")}"><h3>${esc(p.name)}</h3><p>${esc(p.result)}</p><ul class="tags">${p.stack.map(s=>`<li>${s}</li>`).join("")}</ul>
-<button class="ib" style="margin-top:14px" aria-expanded="false">Read case study</button><div class="more"><dl><dt>Problem</dt><dd>${esc(p.problem)}</dd><dt>My role</dt><dd>${esc(p.role)}</dd><dt>Result</dt><dd>${esc(p.result)}</dd></dl><a href="${p.live}">Live</a> · <a href="${p.repo}">Code</a></div></article>`).join("");
+<button class="ib" style="margin-top:14px" aria-expanded="false">Read case study</button><div class="more"><dl><dt>Problem</dt><dd>${esc(p.problem)}</dd><dt>My role</dt><dd>${esc(p.role)}</dd><dt>Result</dt><dd>${esc(p.result)}</dd></dl>${[p.live&&`<a href="${p.live}" rel="noopener">Live</a>`,p.repo&&`<a href="${p.repo}" rel="noopener">Code</a>`].filter(Boolean).join(" · ")}</div></article>`).join("");
 $("#flt").onclick=e=>{const b=e.target.closest("button");if(!b)return;$$("#flt button").forEach(x=>x.setAttribute("aria-pressed",x===b));
  $$(".card").forEach(c=>{const ok=b.dataset.s==="All"||c.dataset.st.split("|").includes(b.dataset.s);c.classList.add("fade");setTimeout(()=>{c.classList.toggle("hide",!ok);requestAnimationFrame(()=>c.classList.remove("fade"))},RM?0:250)})};
 $("#wk").onclick=e=>{const b=e.target.closest("button");if(!b)return;const c=b.closest(".card");b.setAttribute("aria-expanded",c.classList.toggle("open"))};
 $("#sk").innerHTML=Object.entries(D.skills).map(([k,v])=>`<h3>${k}</h3><ul class="tags">${v.map(s=>`<li>${s}</li>`).join("")}</ul>`).join("");
 $("#ex").innerHTML=D.experience.map(x=>`<li><h3>${esc(x.role)}, ${esc(x.org)}</h3><span class="mono">${x.dates}</span><ul>${x.pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></li>`).join("");
-$("#qt").innerHTML=D.quotes.map(q=>`<blockquote><p>“${esc(q.t)}”</p><footer>${esc(q.a)}</footer></blockquote>`).join("");
-$("#rs").href=D.resume;
-$("#soc").insertAdjacentHTML("beforeend",[["GitHub",D.github],["LinkedIn",D.linkedin],["X",D.x]].map(([n,u])=>`<a class="btn" href="${u}" rel="noopener">${n}</a>`).join(""));
-/* heatmap: seeded PRNG, 26 weeks */
-let sd=42;const rnd=()=>(sd=(sd*1664525+1013904223)>>>0)/4294967296;
-$("#heat").innerHTML=Array.from({length:182},()=>`<i data-l="${Math.floor(Math.pow(rnd(),1.6)*5)}"></i>`).join("");
+if(D.quotes.length)$("#qt").innerHTML=D.quotes.map(q=>`<blockquote><p>“${esc(q.t)}”</p><footer>${esc(q.a)}</footer></blockquote>`).join("");else $("#words").remove();
+if(D.resume){$("#rs").href=D.resume;$("#rs").setAttribute("download","")}else $("#rs").remove();
+$("#soc").insertAdjacentHTML("beforeend",[["GitHub",D.github],["LinkedIn",D.linkedin],["X",D.x]].filter(s=>s[1]).map(([n,u])=>`<a class="btn" href="${u}" rel="noopener">${n}</a>`).join(""));
 /* ============ theme ============ */
 const setTheme=t=>{H.dataset.theme=t;try{localStorage.setItem("th",t)}catch(e){}};
-try{const s=localStorage.getItem("th");if(s)H.dataset.theme=s}catch(e){}
 const curTheme=()=>H.dataset.theme||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark");
 $("#thm").onclick=()=>setTheme(curTheme()==="dark"?"light":"dark");
 $("#burger").onclick=e=>{const o=$("#links").classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o)};
@@ -159,48 +168,52 @@ let ti=0,ci=0,del=false;(function tick(){const w=D.typed[ti];ci+=del?-1:1;$("#ty
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&(e.target.classList.add("in"),io.unobserve(e.target))),{threshold:.08});$$(".rv").forEach(x=>io.observe(x));
 const so=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$$(".links a").forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))),{rootMargin:"-45% 0px -50% 0px"});$$("section[id]").forEach(s=>so.observe(s));
 addEventListener("scroll",()=>$("#bar").style.width=scrollY/(H.scrollHeight-innerHeight)*100+"%",{passive:true});
-const fine=matchMedia("(pointer:fine)").matches;
-if(fine&&!RM){const c=$("#cur");c.style.display="block";addEventListener("pointermove",e=>{c.style.left=e.clientX+"px";c.style.top=e.clientY+"px"});
+if(matchMedia("(pointer:fine)").matches&&!RM){const c=$("#cur");c.style.display="block";addEventListener("pointermove",e=>{c.style.left=e.clientX+"px";c.style.top=e.clientY+"px"});
  $$(".mag").forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`};b.onpointerleave=()=>b.style.transform=""})}
-/* ============ hero canvas ============ */
-(function(){const cv=$("#cv"),x=cv.getContext("2d");if(RM)return;let w,h,m={x:-999,y:-999},run=true;const P=[];
- const rs=()=>{w=cv.width=cv.offsetWidth;h=cv.height=cv.offsetHeight;P.length=0;for(let i=0;i<Math.min(70,w/14);i++)P.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3})};rs();addEventListener("resize",rs);
+/* ============ hero canvas (retina-sharp, cached colour) ============ */
+(function(){const cv=$("#cv"),x=cv.getContext("2d");if(RM)return;let w,h,m={x:-999,y:-999},run=true,n=0,ac="";const P=[];
+ const rs=()=>{const r=Math.min(devicePixelRatio||1,2);w=cv.offsetWidth;h=cv.offsetHeight;cv.width=w*r;cv.height=h*r;x.setTransform(r,0,0,r,0,0);P.length=0;for(let i=0;i<Math.min(70,w/14);i++)P.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3})};rs();addEventListener("resize",rs);
  $("#hero").addEventListener("pointermove",e=>{const r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
  document.addEventListener("visibilitychange",()=>{run=!document.hidden;run&&f()});
- function f(){if(!run)return;x.clearRect(0,0,w,h);const ac=getComputedStyle(H).getPropertyValue("--ac");x.fillStyle=ac;x.strokeStyle=ac;
-  for(const p of P){p.x=(p.x+p.vx+w)%w;p.y=(p.y+p.vy+h)%h;const dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx,dy);if(d<120){p.x+=dx/d*1.5;p.y+=dy/d*1.5}
+ function f(){if(!run)return;if(!(n++%30))ac=getComputedStyle(H).getPropertyValue("--ac");x.clearRect(0,0,w,h);x.fillStyle=ac;x.strokeStyle=ac;
+  for(const p of P){p.x=(p.x+p.vx+w)%w;p.y=(p.y+p.vy+h)%h;const dx=p.x-m.x,dy=p.y-m.y,d=Math.hypot(dx,dy)||1;if(d<120){p.x+=dx/d*1.5;p.y+=dy/d*1.5}
    x.globalAlpha=.5;x.fillRect(p.x,p.y,2,2);if(d<160){x.globalAlpha=.25*(1-d/160);x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}}requestAnimationFrame(f)}f()})();
-/* ============ contact ============ */
+/* ============ contact (Web3Forms, mailto fallback) ============ */
 $("#cp").onclick=()=>{(navigator.clipboard?.writeText(D.email)||Promise.reject()).then(()=>toast("Email copied"),()=>toast(D.email))};
-$("#cf").onsubmit=e=>{e.preventDefault();const f=e.target;let bad=0;
+$("#cf").onsubmit=async e=>{e.preventDefault();const f=e.target;let bad=0;
  [["n",v=>v.trim(),"Enter your name."],["e",v=>/^\S+@\S+\.\S+$/.test(v),"Enter a valid email."],["m",v=>v.trim().length>9,"Write at least 10 characters."]].forEach(([k,t,msg])=>{const i=f[k],ok=t(i.value);i.setAttribute("aria-invalid",!ok);i.nextElementSibling.textContent=ok?"":msg;bad+=!ok});
- if(bad)return;location.href=`mailto:${D.email}?subject=${encodeURIComponent("Hello from "+f.n.value)}&body=${encodeURIComponent(f.m.value+"\n\n"+f.e.value)}`;$("#ok").hidden=false};
+ if(bad)return;const b=f.querySelector("button"),ok=$("#ok");b.disabled=true;b.textContent="Sending…";
+ const mail=()=>{location.href=`mailto:${D.email}?subject=${encodeURIComponent("Hello from "+f.n.value)}&body=${encodeURIComponent(f.m.value+"\n\n"+f.e.value)}`;ok.textContent="Opening your email app as a fallback…"};
+ try{if(!WF_KEY)throw 0;
+  const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:WF_KEY,name:f.n.value,email:f.e.value,message:f.m.value,subject:"Portfolio message from "+f.n.value})});
+  if(!(await r.json()).success)throw 0;ok.textContent="Thanks, your message was sent. I’ll reply soon.";f.reset()}
+ catch(_){mail()}
+ ok.hidden=false;b.disabled=false;b.textContent="Send message"};
 /* ============ terminal ============ */
 const T=$("#term"),O=$("#out"),I=$("#in");let hist=[],hi=0,q=[],busy=false;
-const closeAll=()=>{T.classList.remove("open");$("#pal").classList.remove("open");stopMx()};
-const openT=()=>{T.classList.add("open");I.focus();if(!O.children.length)print(["Welcome to portfolio.sh. Type <span class=c>help</span> to list commands."])};
+const closeAll=()=>{const was=T.classList.contains("open");T.classList.remove("open");was&&openT.f&&openT.f.focus({preventScroll:true});$("#pal").classList.remove("open")};
+const openT=()=>{if(!T.classList.contains("open"))openT.f=document.activeElement;T.classList.add("open");I.focus();if(!O.children.length)print(["Welcome to portfolio.sh. Type <span class=c>help</span> to list commands."])};
 function print(lines,fast){lines.forEach(l=>q.push(l));if(fast||RM)flush();else pump()}
 function pump(){if(busy)return;busy=true;(function n(){const l=q.shift();if(l===undefined){busy=false;return}add(l);setTimeout(n,14)})()}
 function flush(){while(q.length)add(q.shift());busy=false}
 function add(l){const d=document.createElement("div");d.innerHTML=l||"&nbsp;";O.appendChild(d);O.scrollTop=1e9}
 const ln=u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`;
-const files={"about.txt":()=>[D.bio],"skills.json":()=>[esc(JSON.stringify(D.skills,null,2))],"contact.txt":()=>[D.email,D.github]};
+const files={"about.txt":()=>[esc(D.bio)],"skills.json":()=>[esc(JSON.stringify(D.skills,null,2))],"contact.txt":()=>[D.email,D.github]};
 const C={
 help:()=>["Commands: "+Object.keys(C).join(", "),"Tip: Tab completes, ↑/↓ browse history, Ctrl+L clears."],
-about:()=>{go("about");return[`${D.name} — ${D.title}, ${D.location}`,D.pitch]},
+about:()=>{go("about");return[`${D.name} — ${D.title}, ${D.location}`,esc(D.pitch)]},
 skills:()=>{go("skills");return Object.entries(D.skills).map(([k,v])=>`<span class=c>${k}</span>: ${v.join(", ")}`)},
 projects:()=>{go("work");return D.projects.map(p=>`<span class=c>${p.id}</span> — ${esc(p.result)}`).concat(["Run <span class=c>project &lt;name&gt;</span> for detail."])},
 project:a=>{const p=D.projects.find(p=>p.id===(a[0]||"").toLowerCase()||p.name.toLowerCase()===(a[0]||"").toLowerCase());return p?[`<span class=c>${esc(p.name)}</span> (${p.role})`,"Problem: "+esc(p.problem),"Stack: "+p.stack.join(", "),"Result: "+esc(p.result)]:["Usage: project <name>. Try: "+D.projects.map(p=>p.id).join(", ")]},
 experience:()=>{go("experience");return D.experience.map(x=>`${x.dates}  ${esc(x.role)} @ ${esc(x.org)}`)},
 contact:()=>{go("contact");return["Email: "+D.email,"GitHub: "+ln(D.github),"LinkedIn: "+ln(D.linkedin)]},
-resume:()=>["Résumé: "+ln(D.resume)],github:()=>[ln(D.github)],
+resume:()=>[D.resume?"CV: "+ln(D.resume):"CV coming soon."],github:()=>[ln(D.github)],
 theme:a=>{const t=a[0];if(t!=="dark"&&t!=="light")return["Usage: theme [dark|light]"];setTheme(t);return["Theme set to "+t]},
-clear:()=>{O.innerHTML="";return[]},whoami:()=>["visitor"],ls:()=>Object.keys(files).join("  ").split("\n"),
-cat:a=>files[a[0]]?files[a[0]]():["cat: "+(a[0]||"")+": No such file"],cd:()=>["Nothing to see in other directories."],pwd:()=>["/home/visitor"],
+clear:()=>{O.innerHTML="";return[]},whoami:()=>["visitor"],ls:()=>[Object.keys(files).join("  ")],
+cat:a=>files[a[0]]?files[a[0]]():["cat: "+esc(a[0]||"")+": No such file"],cd:()=>["Nothing to see in other directories."],pwd:()=>["/home/visitor"],
 date:()=>[new Date().toString()],echo:a=>[esc(a.join(" "))],history:()=>hist.map((h,i)=>`${i+1}  ${esc(h)}`),
 sudo:()=>["visitor is not in the sudoers file. This incident will be reported to… nobody."],
-neofetch:()=>[`<span class=c>   ___      </span> ${esc(D.name)}@portfolio`,`<span class=c>  / _ \\     </span> Role: ${D.title}`,`<span class=c> | | | |    </span> Location: ${D.location}`,`<span class=c> | |_| |    </span> Experience: ${yrs} years`,`<span class=c>  \\___/     </span> Stack: ${Object.values(D.skills)[0].slice(0,3).join(", ")}`],
-matrix:()=>{startMx();return["Matrix running. Press Esc to stop."]}};
+neofetch:()=>[`<span class=c>   ___      </span> ${esc(D.name)}@portfolio`,`<span class=c>  / _ \\     </span> Role: ${D.title}`,`<span class=c> | | | |    </span> Location: ${D.location}`,`<span class=c> | |_| |    </span> Experience: ${yrs} years`,`<span class=c>  \\___/     </span> Stack: ${Object.values(D.skills)[0].slice(0,3).join(", ")}`]};
 function run(v){add(`<span class=c>visitor@portfolio:~$</span> ${esc(v)}`);const [c,...a]=v.trim().split(/\s+/);if(!c)return;hist.push(v);hi=hist.length;
  if(C[c])print(C[c](a));else print([`${esc(c)}: command not found. Try <span class=c>help</span>.`])}
 I.addEventListener("keydown",e=>{
@@ -213,9 +226,6 @@ I.addEventListener("keydown",e=>{
  else flush()});
 $("#tbtn").onclick=openT;$("#tx").onclick=closeAll;T.onclick=e=>{if(e.target===T)closeAll()};
 $("#crt").onclick=e=>{const on=T.classList.toggle("crt");e.target.setAttribute("aria-pressed",on);e.target.textContent=on?"CRT on":"CRT off"};T.classList.add("crt");
-let mxT;function startMx(){const c=$("#mx"),x=c.getContext("2d");c.style.display="block";c.width=c.offsetWidth;c.height=c.offsetHeight;const cols=Math.floor(c.width/14),y=Array(cols).fill(0);
- clearInterval(mxT);mxT=setInterval(()=>{x.fillStyle="rgba(5,10,8,.1)";x.fillRect(0,0,c.width,c.height);x.fillStyle="#3ddba8";x.font="14px monospace";y.forEach((v,i)=>{x.fillText(String.fromCharCode(0x30A0+Math.random()*60),i*14,v*14);y[i]=v*14>c.height&&Math.random()>.97?0:v+1})},50);setTimeout(stopMx,8000)}
-function stopMx(){clearInterval(mxT);$("#mx").style.display="none"}
 /* ============ command palette (on "/") ============ */
 const acts=[...["about","work","skills","experience","contact"].map(s=>["Go to "+s,()=>go(s)]),["Toggle theme",()=>$("#thm").click()],["Open terminal",()=>{closeAll();openT()}],["Copy email",()=>$("#cp").click()]];
 const P=$("#pal"),pq=$("#pq"),pl=$("#pl");let sel=0,cur=acts;
@@ -224,13 +234,20 @@ const openP=()=>{P.classList.add("open");pq.value="";cur=acts;sel=0;drawP();pq.f
 pq.oninput=()=>{cur=acts.filter(a=>a[0].toLowerCase().includes(pq.value.toLowerCase()));sel=0;drawP()};
 pq.onkeydown=e=>{if(e.key==="ArrowDown"){e.preventDefault();sel=Math.min(cur.length-1,sel+1);drawP()}else if(e.key==="ArrowUp"){e.preventDefault();sel=Math.max(0,sel-1);drawP()}else if(e.key==="Enter"&&cur[sel]){const a=cur[sel][1];P.classList.remove("open");a()}};
 pl.onclick=e=>{const b=e.target.closest("button");if(b){P.classList.remove("open");cur[+b.dataset.i][1]()}};P.onclick=e=>{if(e.target===P)closeAll()};
+/* ============ focus trap for dialogs ============ */
+addEventListener("keydown",e=>{if(e.key!=="Tab"||e.defaultPrevented)return;
+ const d=T.classList.contains("open")?T:P.classList.contains("open")?P:null;if(!d)return;
+ const f=$$("button,input,a[href]",d).filter(x=>x.offsetParent&&!x.disabled);if(!f.length)return;
+ const a=f[0],z=f[f.length-1];
+ if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+ else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
 /* ============ global keys + konami ============ */
 const K="ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a".split(",");let kp=0;
 addEventListener("keydown",e=>{const typing=/INPUT|TEXTAREA/.test(document.activeElement.tagName);
  if(e.key==="Escape"){closeAll();return}
  if(e.key==="`"&&!typing||(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();T.classList.contains("open")?closeAll():openT();return}
  if(e.key==="/"&&!typing){e.preventDefault();openP();return}
- kp=e.key===K[kp]?kp+1:e.key===K[0]?1:0;if(kp===K.length){kp=0;H.style.setProperty("--ac","#ffb454");toast("Konami unlocked: accent shifted to amber. Hire me?");$$(".badge").forEach(b=>b.lastChild.textContent="Konami master — open to work")}});
+ kp=e.key===K[kp]?kp+1:e.key===K[0]?1:0;if(kp===K.length){kp=0;H.style.setProperty("--ac","#ffb454");toast("Konami unlocked: accent shifted to amber. Hire me?")}});
 /* ============ boot sequence ============ */
 (function(){const b=$("#boot"),L=["[  OK  ] Loading portfolio.service","[  OK  ] Mounting /home/"+D.name.split(" ")[0].toLowerCase(),"[  OK  ] Starting design-system.target","[  OK  ] Reached target Ready","Welcome."];let i=0;
  const fin=()=>{b.style.opacity=0;setTimeout(()=>b.remove(),500)};
